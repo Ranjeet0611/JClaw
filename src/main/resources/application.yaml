@@ -1,0 +1,13 @@
+spring:
+  ai:
+    ollama:
+      chat:
+        options:
+          model: qwen2.5:14b
+    model:
+      chat: ollama
+agent:
+  channels:
+    telegram:
+      username: // provide your telegram username here
+      token: // provide your telegram bot token here
